@@ -1,0 +1,318 @@
+{
+  "guitarra": [
+    {
+      "id": "g1",
+      "title": "Postura e segurar a guitarra",
+      "meta": "Posição correta do corpo, braço e mão.",
+      "extra": "Evita lesões e facilita os movimentos.",
+      "link": "https://www.youtube.com/watch?v=XgRC1RBChNI"
+    },
+    {
+      "id": "g2",
+      "title": "Nomes das cordas (de cima para baixo)",
+      "meta": "E A D G B e (Mi Lá Ré Sol Si Mi).",
+      "extra": "Aprenda o nome das cordas.",
+      "link": "https://www.youtube.com/watch?v=VS9CnINosTA"
+    },
+    {
+      "id": "g3",
+      "title": "Afinação com afinador eletrônico ou app",
+      "meta": "Aprender a usar afinador e ajustar as tarrachas.",
+      "extra": "Afine sempre antes de tocar.",
+      "link": "https://www.youtube.com/watch?v=5YAXLbUV36E"
+    },
+    {
+      "id": "g4",
+      "title": "Primeiras notas na 1ª casa (cordas soltas + 1ª casa)",
+      "meta": "Tocar notas individuais com clareza.",
+      "extra": "Foque em pressionar firmemente sem tensão.",
+      "link": "https://www.youtube.com/watch?v=X3182sxwuuU"
+    },
+    {
+      "id": "g5",
+      "title": "Leitura de tablatura básica",
+      "meta": "Entender linhas e números representando cordas/casas.",
+      "extra": "Comece com melodias simples como 'Ode à Alegria'.",
+      "link": "https://www.youtube.com/watch?v=FYLoyA5gqA4"
+    },
+    {
+      "id": "g6",
+      "title": "Power chords (acordes de quinta)",
+      "meta": "Formas básicas em cordas graves.",
+      "extra": "Perfeitos para rock, punk e metal.",
+      "link": "https://www.youtube.com/watch?v=kZXDdc5gnpk"
+    },
+    {
+      "id": "g7",
+      "title": "Ritmo com palhetada em oitavos",
+      "meta": "Tocar 'para baixo e para cima' mantendo o tempo.",
+      "extra": "Use metrônomo e comece bem devagar.",
+      "link": "https://www.youtube.com/watch?v=WHtq9SCmVzc"
+    },
+    {
+      "id": "g8",
+      "title": "Primeiros riffs completos",
+      "meta": "Juntar mão direita + esquerda + tablatura.",
+      "extra": "Escolha músicas que você gosta, mas simples.",
+      "link": "https://www.youtube.com/watch?v=XgghfgvAXMs"
+    },
+    {
+      "id": "g9",
+      "title": "Formas básicas de acordes maiores/menores abertos",
+      "meta": "C, D, G, Em, Am...",
+      "extra": "Trabalhe troca suave entre 2 acordes primeiro.",
+      "link": "https://www.youtube.com/watch?v=csXhE1f0dNw"
+    },
+    {
+      "id": "g10",
+      "title": "Ritmos de base com acordes abertos",
+      "meta": "Aplicar acordes em batidas populares.",
+      "extra": "Ex: pop, rock leve, louvor, etc.",
+      "link": "https://www.youtube.com/playlist?list=PLxSC-Ztg5uGSh50Ys4-b0H-2OdY0E3G5i"
+    },
+    {
+      "id": 1,
+      "title": "Acordes com Pestana (Bar Chords)",
+      "meta": "Aprender as formas principais (E e A) para tocar qualquer acorde maior ou menor em todo o braço da guitarra.",
+      "extra": "Foque em pressionar a pestana com o lado do dedo indicador, não a ponta, e use o peso do braço para ajudar na pressão.",
+      "link": "https://www.youtube.com/watch?v=bUovgHtf6k8"
+    },
+    {
+      "id": 2,
+      "title": "Escala Pentatônica Menor (Posição 1)",
+      "meta": "O mapa fundamental para improvisação e criação de solos simples, essencial para blues e rock.",
+      "extra": "Pratique a escala em diferentes tons (ex: Lá menor) usando um metrônomo para desenvolver precisão rítmica.",
+      "link": "https://www.youtube.com/watch?v=oXQIra_PRFc"
+    },
+    {
+      "id": 3,
+      "title": "Hammer-ons e Pull-offs (Técnicas de Legato)",
+      "meta": "Técnicas para conectar notas de forma fluida sem a necessidade de palhetar cada uma delas individualmente.",
+      "extra": "O pull-off exige um 'puxão' lateral do dedo para soar a nota da casa anterior com clareza.",
+      "link": "https://www.youtube.com/watch?v=SbZrcuQ19f0"
+    },
+    {
+      "id": 4,
+      "title": "Uso do Palm Muting (Abafamento da Palma)",
+      "meta": "Técnica rítmica essencial para adicionar peso, percussão e 'punch' ao som, muito usada em riffs de rock e metal.",
+      "extra": "A palma deve tocar levemente as cordas perto da ponte (bridge) para abafar o som sem matá-lo completamente.",
+      "link": "https://www.youtube.com/watch?v=12sE-YAyJ64"
+    },
+    {
+      "id": 5,
+      "title": "Bends (Alavancagem de Cordas)",
+      "meta": "Técnica expressiva para elevar o tom de uma nota, crucial para solos melódicos e blues.",
+      "extra": "Use os dedos médio e anelar juntos para dar mais força e controle ao bend, mirando a afinação exata (meio tom ou tom inteiro).",
+      "link": "https://www.youtube.com/watch?v=paIwj-6sJBs"
+    }
+  ],
+  "baixo": [
+    {
+      "id": "b1",
+      "title": "Postura e regulagem básica do baixo",
+      "meta": "Altura da correia, posição da mão direita.",
+      "extra": "Importante para conforto e pegada.",
+      "link": "https://www.youtube.com/watch?v=VPTpXWyBed8"
+    },
+    {
+      "id": "b2",
+      "title": "Afinação e nomes das cordas",
+      "meta": "E A D G",
+      "extra": "Memorize as notas das cordas soltas.",
+      "link": "https://www.youtube.com/watch?v=Sxw_aOOUlvs"
+    },
+    {
+      "id": "b3",
+      "title": "Técnica de dedos (índice e médio)",
+      "meta": "Alternância simples em uma corda.",
+      "extra": "Evite tensionar o ombro e o punho.",
+      "link": "https://www.youtube.com/watch?v=vNs_4-8GFog"
+    },
+    {
+      "id": "b4",
+      "title": "Leitura de tablatura para baixo",
+      "meta": "Ler e executar linhas simples.",
+      "extra": "Comece com grooves de duas notas.",
+      "link": "https://www.youtube.com/watch?v=JKZBEHp2L9s"
+    },
+    {
+      "id": "b5",
+      "title": "Toque junto com metrônomo",
+      "meta": "Notas em semínimas (1 por tempo).",
+      "extra": "Foque em constância e divisão igual.",
+      "link": "https://www.youtube.com/watch?v=qZdXKH7ODQc"
+    },
+    {
+      "id": "b6",
+      "title": "Padrões de oitavas",
+      "meta": "Raiz + oitava na mesma corda/corda vizinha.",
+      "extra": "Muito usado em linhas de pop e funk.",
+      "link": "https://www.youtube.com/watch?v=WdiPZb54gJA"
+    },
+    {
+      "id": "b7",
+      "title": "Grooves simples em 2 acordes",
+      "meta": "Aplicar padrões rítmicos e notas de apoio.",
+      "extra": "Use backing tracks lentas.",
+      "link": "https://www.youtube.com/watch?v=6Q4Enx1Lg_U"
+    },
+    {
+      "id": "b8",
+      "title": "Articulação: ghost notes",
+      "meta": "Notas percussivas entre notas principais.",
+      "extra": "Ajuda o baixo a 'andar' com a bateria.",
+      "link": "https://www.youtube.com/watch?v=RjxIfpEbnN4"
+    },
+    {
+      "id": "b9",
+      "title": "Criação de linhas básicas a partir de acordes",
+      "meta": "Pensar em tônicas, 5ª e 8ª.",
+      "extra": "Ótimo para tocar com outros músicos.",
+      "link": "https://www.youtube.com/watch?v=ZWNxEvqXM70"
+    },
+    {
+      "id": "b10",
+      "title": "Tocar músicas completas simples",
+      "meta": "Juntar tudo em repertório real.",
+      "extra": "Grave-se para ouvir sua evolução.",
+      "link": "https://www.youtube.com/watch?v=w6xB6WFntxw"
+    },
+    {
+      "id": "g11",
+      "title": "Ritmos em semicolcheias e sincopados",
+      "meta": "Dominar a leitura e execução de ritmos baseados em semicolcheias (16th notes) e o uso de sincopação para criar pulso e complexidade rítmica.",
+      "extra": "A prática com o metrônomo deve se concentrar em sentir o 'e' e o 'a' de cada tempo."
+    },
+    {
+      "id": "g12",
+      "title": "Pentatônicas Maior e Menor Móveis",
+      "meta": "Aprender e aplicar os 5 boxes (padrões) da escala pentatônica em todo o braço, usando-as para criar fills e solos curtos.",
+      "extra": "Focar na transposição dos padrões para diferentes tonalidades e na localização das tônicas dentro de cada shape."
+    },
+    {
+      "id": "g13",
+      "title": "Arpejos de Tríades (Maior, Menor, Diminuto)",
+      "meta": "Identificar e executar arpejos de tríades (1-3-5) em diferentes regiões do braço para fornecer uma base harmônica mais rica, indo além da tônica e quinta.",
+      "extra": "Usar arpejos em vez da tônica para criar movimento vertical e destaque harmônico na linha de baixo."
+    },
+    {
+      "id": "g14",
+      "title": "Introdução ao Slap e Pop (Tumbada e Puxada)",
+      "meta": "Aprender a técnica fundamental de percussão (slap) e puxada (pop) no baixo, e aplicá-la em grooves rítmicos simples de funk e rock.",
+      "extra": "Manter o volume consistente entre o slap (polegar) e o pop (dedo) é o maior desafio inicial."
+    },
+    {
+      "id": "g15",
+      "title": "Criação de Linhas sobre Progressões I-IV-V",
+      "meta": "Analisar e construir linhas de baixo eficazes sobre a progressão harmônica mais comum (Blues, Rock, Pop), utilizando escalas, arpejos e inversões de acordes.",
+      "extra": "Estudar exemplos clássicos de linhas de baixo que utilizam esta progressão como espinha dorsal."
+    }
+  ],
+  "bateria": [
+    {
+      "id": "d1",
+      "title": "Montagem e ergonomia da bateria",
+      "meta": "Altura de banco, ângulo dos tambores e pratos.",
+      "extra": "Tudo ao alcance, sem esforço exagerado.",
+      "link": "https://www.youtube.com/watch?v=bWq_tjZsgto"
+    },
+    {
+      "id": "d2",
+      "title": "Pegada das baquetas",
+      "meta": "Matched grip (tradicional) básica.",
+      "extra": "Evite segurar forte demais.",
+      "link": "https://www.youtube.com/watch?v=sAfoN3kVwrA"
+    },
+    {
+      "id": "d3",
+      "title": "Rudimentos básicos: single strokes",
+      "meta": "Direita–Esquerda alternado",
+      "extra": "Comece no pad ou caixa com metrônomo.",
+      "link": "https://www.youtube.com/watch?v=9jcaF5TagUc"
+    },
+    {
+      "id": "d4",
+      "title": "Primeiro groove de rock (8ths no hi-hat)",
+      "meta": "Chimbal em oitavas, caixa no 2 e 4, bumbo simples.",
+      "extra": "O clássico groove de rock.",
+      "link": "https://www.youtube.com/watch?v=SzISvOIBFcI"
+    },
+    {
+      "id": "d5",
+      "title": "Coordenação com bumbo duplo simples",
+      "meta": "Bumbo em tempos específicos do groove.",
+      "extra": "Trabalhe bem devagar até ficar natural.",
+      "link": "https://www.youtube.com/watch?v=vW1OhIb7K-g"
+    },
+    {
+      "id": "d6",
+      "title": "Viradas simples em semínimas/colcheias",
+      "meta": "Passar por caixa e tons com controle.",
+      "extra": "Use contagem em voz alta.",
+      "link": "https://www.youtube.com/watch?v=ufYkBaET5hI"
+    },
+    {
+      "id": "d7",
+      "title": "Dinâmica: tocar forte x fraco",
+      "meta": "Controle do volume entre partes do kit.",
+      "extra": "Ajuda a música a 'respirar'.",
+      "link": "https://www.youtube.com/watch?v=lJFb-_byMgA"
+    },
+    {
+      "id": "d8",
+      "title": "Grooves em outros estilos (pop/funk leve)",
+      "meta": "Variar o padrão mantendo pulso firme.",
+      "extra": "Ouça muito o bumbo e baixo juntos.",
+      "link": "https://www.youtube.com/playlist?list=PLLHI4bk_qfNm4rLXtjisuvNZulG02_zaa"
+    },
+    {
+      "id": "d9",
+      "title": "Tocar junto com músicas simples",
+      "meta": "Aplicar grooves e viradas em repertório real.",
+      "extra": "Grave áudio ou vídeo da prática.",
+      "link": "https://www.youtube.com/watch?v=N6blyKPI9jk"
+    },
+    {
+      "id": "d10",
+      "title": "Planejar rotina semanal de estudo",
+      "meta": "Organizar blocos curtos focados.",
+      "extra": "Misture técnica, groove e repertório.",
+      "link": "https://www.youtube.com/watch?v=hKYoDVZIevY"
+    },
+    {
+      "id": "g11",
+      "title": "Rudimentos: Double Strokes (Toques Duplos)",
+      "meta": "Aprender a técnica de toques duplos (RR LL) e aplicá-los em exercícios de velocidade e resistência.",
+      "extra": "Concentre-se na consistência do volume e espaçamento entre o primeiro e o segundo toque de cada mão.",
+      "link": "https://www.youtube.com/watch?v=TYzM1eofMio"
+    },
+    {
+      "id": "g12",
+      "title": "Leitura Rítmica Básica",
+      "meta": "Introdução à notação musical: reconhecer e tocar semínimas, colcheias e suas pausas correspondentes.",
+      "extra": "Use um livro de leitura rítmica para correlacionar o que você toca com o que você vê no papel.",
+      "link": "https://www.youtube.com/watch?v=3deaZGeyzX4"
+    },
+    {
+      "id": "g13",
+      "title": "Uso do Metrônomo: Subdivisões e Feeling",
+      "meta": "Praticar grooves e viradas ouvindo o metrônomo em diferentes subdivisões (2 e 4) e testar deslocamentos (tocar no 'e' ou no 'a').",
+      "extra": "Comece com o metrônomo tocando apenas nas notas 2 e 4 (backbeat) para melhorar seu senso de tempo interno.",
+      "link": "https://www.youtube.com/watch?v=dH1yYcrBdSc"
+    },
+    {
+      "id": "g14",
+      "title": "Grooves com Chimbal Aberto (Open Hi-Hat)",
+      "meta": "Aprender a técnica de abrir e fechar o chimbal de forma controlada, aplicando-a em grooves de rock e funk para criar acentuações e texturas.",
+      "extra": "O segredo é a coordenação precisa entre o pé esquerdo (fechando) e a mão direita (tocando a nota seguinte).",
+      "link": "https://www.youtube.com/watch?v=iJ_8uV0d1VI"
+    },
+    {
+      "id": "g15",
+      "title": "Introdução à Técnica Moeller e Rebound",
+      "meta": "Entender o conceito de rebound natural da baqueta e a movimentação 'up-down' da técnica Moeller para maior eficiência e menos esforço.",
+      "extra": "Pratique a 'gota' (tap) e o 'chicote' (whip) lentamente, focando em deixar a baqueta fazer o trabalho.",
+      "link": "https://www.youtube.com/watch?v=iOhsu819WXo"
+    }
+  ]
+}

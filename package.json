@@ -1,0 +1,16 @@
+{
+  "name": "knowledge-generator",
+  "version": "1.0.0",
+  "description": "Gerador de base de conhecimento usando a Gemini API e servidor web simples para o projeto Pilar da Música.",
+  "main": "gerador.js",
+  "scripts": {
+    "start": "node gerador.js",
+    "gerar": "node -r dotenv/config gerador.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
