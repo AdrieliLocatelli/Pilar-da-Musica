@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pilar da Música</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">
+      <img src="images/pilardamusica.png" alt="Pilar da Música" class="logo-image" />
+    </h1>
+    <p class="subtitle">Um guia para iniciantes de Guitarra, Baixo e Bateria</p>
+  </header>
+
+  <nav class="instrument-nav" aria-label="Escolha do instrumento">
+    <div class="instrument-buttons">
+      <button class="instrument-btn" data-instrument="guitarra">Guitarra</button>
+      <button class="instrument-btn" data-instrument="baixo">Baixo</button>
+      <button class="instrument-btn" data-instrument="bateria">Bateria</button>
+    </div>
+  </nav>
+
+  <main class="layout">
+    <section class="card track" aria-label="Trilha de estudo">
+      <header class="track-header">
+        <h2 id="track-title">Trilha - Guitarra</h2>
+        <p id="track-progress" class="track-progress"></p>
+      </header>
+      <div id="generate-more-wrapper" class="generate-more-wrapper" hidden>
+        <button id="generate-more-btn" class="secondary-btn">+ Gerar mais aulas</button>
+        <p id="generated-count" class="hint"></p>
+        <div id="generate-more-loading" class="loading" hidden>Gerando novas aulas...</div>
+        <div id="generate-more-error" class="error" hidden></div>
+      </div>
+      <div id="modules-list" class="modules-list"></div>
+      <p class="hint track-hint">Os tópicos são liberados em blocos de 5. Conclua um bloco para liberar o próximo.</p>
+    </section>
+
+    <section class="card gemini" aria-label="Recomendações com Gemini">
+      <header>
+        <h2>Recomendações Personalizadas</h2>
+        <p id="gemini-status" class="hint"></p>
+      </header>
+      <div class="gemini-content">
+        <label for="gemini-question" class="field-label">
+          Alguma dúvida ou foco específico?
+        </label>
+        <textarea id="gemini-question" rows="3" placeholder="Ex: Quero focar em ritmo na bateria, o que estudo agora?"></textarea>
+
+        <button id="gemini-button" class="primary-btn">Pedir recomendações</button>
+
+        <div id="gemini-loading" class="loading" hidden>Consultando o Professor...</div>
+        <div id="gemini-error" class="error" hidden></div>
+        <article id="gemini-result" class="gemini-result" hidden></article>
+
+        <div class="gemini-conversation">
+          <div class="teacher-row">
+            <div class="teacher-avatar" aria-hidden="true">
+              <img id="teacher-avatar-image" src="images/Tom.png" alt="Tom - Professor de guitarra" />
+            </div>
+            <div class="teacher-info">
+              <p id="teacher-name" class="teacher-name">Tom</p>
+              <div id="gemini-messages" class="gemini-messages">
+                <div class="speech-bubble speech-bubble--teacher speech-bubble--hint">
+                  Comece estudando algumas aulas, e depois peça recomendações para eu te guiar nos próximos módulos.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lesson-panel" class="lesson-panel" aria-hidden="true">
+    <div class="lesson-panel__backdrop"></div>
+    <aside class="lesson-panel__content" role="dialog" aria-modal="true" aria-labelledby="lesson-panel-title">
+      <header class="lesson-panel__header">
+        <h2 id="lesson-panel-title" class="lesson-panel__title">Aula</h2>
+        <button type="button" id="lesson-panel-close" class="lesson-panel__close" aria-label="Fechar detalhes da aula">×</button>
+      </header>
+      <p id="lesson-panel-status" class="lesson-panel__status"></p>
+      <p id="lesson-panel-meta" class="lesson-panel__meta"></p>
+      <p id="lesson-panel-extra" class="lesson-panel__extra"></p>
+      <div id="lesson-panel-video" class="lesson-panel__video"></div>
+      <div class="lesson-panel__actions">
+        <button type="button" id="lesson-panel-complete" class="primary-btn">Marcar como concluído</button>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+      <ul>
+        <a href="https://github.com/AdrieliLocatelli">GitHub</a>
+      </ul>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
